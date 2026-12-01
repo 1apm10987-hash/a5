@@ -7,6 +7,16 @@ import random
 user_action = input("Enter throw (rock, paper, scissors): ")
 ai_action = random.choice(["rock", "paper", "scissors"])
 
+
+
+
+for user_action != null:
+	if user_action == null:
+		break
+	else:
+
+
+
 print(f"\nYou chose {user_action}, AI chose {ai_action}.\n")
 
 if user_action == ai_action:
